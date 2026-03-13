@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./matmul)",
+      "Bash(g++ -O2 -std=c++17 -mavx2 -mfma -shared -fPIC -static-libgcc -static-libstdc++ -static -o simd_matmul.dll simd_matmul_lib.cpp -lwinpthread)",
+      "Bash(PYTHONPATH=C:tf python infer_any_model.py)"
+    ]
+  }
+}
